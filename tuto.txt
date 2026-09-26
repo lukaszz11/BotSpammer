@@ -1,0 +1,16 @@
+
+nslookup -type=SRV _minecraft._tcp.WPISZ_TU_ADRES
+
+
+pip install mcstatus
+
+
+pip install dnspython
+
+
+pip install botmine
+
+
+pip install mineflayer
+
+nodejs.org

@@ -1,0 +1,59 @@
+{
+  "host": "superhub.aternos.me",
+  "port": 45595,
+  "version": "1.21.11",
+  "sloty": 100,
+  "opoznienieNowyBot": [
+    1000,
+    3000
+  ],
+  "opoznienieStartowe": [
+    3000,
+    5000
+  ],
+  "hasloRejestracji": "Haslo123@@",
+  "prefixBota": "Bot",
+  "trybNickow": "losowy",
+  "customNicki": [
+    "Steve",
+    "Alex",
+    "Notch"
+  ],
+  "rejestracjaDelay": 2000,
+  "chodzenie": true,
+  "chodzenieInterwal": [
+    3000,
+    8000
+  ],
+  "antiAfk": true,
+  "antiAfkInterwal": [
+    20000,
+    60000
+  ],
+  "throttleDelay": 20000,
+  "pokazChat": true,
+  "pokazEventy": true,
+  "spamInterwal": [
+    800,
+    2000
+  ],
+  "uzywajProxy": true,
+  "maxRetryProxy": 3,
+  "humanHotbar": false,
+  "humanCrouch": false,
+  "humanReply": false,
+  "humanToss": false,
+  "watchdog": false,
+  "proactiveReconnect": false,
+  "autosave": true,
+  "logDoPliku": false,
+  "sprawdzProxyPrzyStarcie": false,
+  "adaptiveJoinDelay": true,
+  "nocnySleep": true,
+  "nocnySleepOd": 2,
+  "nocnySleepDo": 6,
+  "chatFloodLimit": 10,
+  "chatFloodOkno": 10000,
+  "viewer": true,
+  "viewerPortStart": 3000
+}
