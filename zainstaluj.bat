@@ -1,15 +1,15 @@
 @echo off
-echo Pobieranie plikow bota...
-curl -L -s https://githubusercontent.com -o bot5-4.js
-curl -L -s https://githubusercontent.com -o package.json
-curl -L -s https://githubusercontent.com -o pyproject.toml
-curl -L -s https://githubusercontent.com -o config.json
+title Instalator BotSpammer
+echo [1/3] Automatyczne pobieranie wszystkich plikow z GitHuba...
+powershell -Command "$r = Invoke-RestMethod https://github.com; foreach($f in $r){ if($f.type -eq 'file'){ Invoke-WebRequest -Uri $f.download_url -OutFile $f.name } }"
 
-echo Instalowanie bibliotek Python...
+echo [2/3] Instalowanie zaleznosci Python (requests, botmine)...
 pip install .
 
-echo Instalowanie bibliotek Node.js...
-npm install
+echo [3/3] Instalowanie zaleznosci Node.js (mineflayer, canvas)...
+call npm install
 
-echo Gotowe! Wszystko zostalo zainstalowane bezpośrednio.
-del zainstaluj.bat
+echo ===================================================
+echo Sukces! Wszystkie pliki pobrane i zainstalowane automatycznie.
+echo ===================================================
+pause
