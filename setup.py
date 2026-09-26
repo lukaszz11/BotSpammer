@@ -1,7 +1,8 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="moja_paczka", # Nazwa, którą wpisuje się po 'pip install'
+    name="BotSpammer",
     version="0.1",
     packages=find_packages(),
+    py_modules=["skrypt"], # Zmień "skrypt" na dokładną nazwę Twojego pliku .py (bez końcówki .py)
 )
